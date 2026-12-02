@@ -9,3 +9,4 @@ add_subdirectory(practices/02)
 add_subdirectory(practices/03)
 
 add_subdirectory(homeworks/hw01)
+add_subdirectory(homeworks/hw02)
